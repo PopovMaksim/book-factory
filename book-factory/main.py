@@ -1,12 +1,15 @@
 import random
+
+
 class Book:
     def __init__(self, title, author, year):
         self.title = title
         self.author = author
         self.year = year
-    
+
     def __repr__(self):
         return f"Book(title='{self.title}', author='{self.author}', year={self.year})"
+
 
 def create_random_book():
     titles = [
@@ -14,7 +17,7 @@ def create_random_book():
         "Shadow Rising",
         "Ocean of Stars",
         "Silent Forest",
-        "Golden Empire"
+        "Golden Empire",
     ]
 
     authors = [
@@ -22,7 +25,7 @@ def create_random_book():
         "John Carter",
         "Emma Wilson",
         "Michael Brown",
-        "Sophia Taylor"
+        "Sophia Taylor",
     ]
 
     title = random.choice(titles)
@@ -35,7 +38,6 @@ def create_random_book():
 def main():
     b1 = create_random_book()
     print(b1)
-
 
 
 if __name__ == "__main__":
